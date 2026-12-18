@@ -714,10 +714,6 @@ spriteTypes = {
 	#	name = "GFX_ENG_mdg_ship_hull_frigate_4_medium"
 	#	texturefile = "gfx/interface/technologies/ENG_mdg_frigate_4.dds"
 	#}
-	#SpriteType = {
-	#	name = "GFX_ENG_mdg_ship_hull_frigate_5_medium"
-	#	texturefile = "gfx/interface/technologies/ENG_mdg_frigate_5.dds"
-	#}
 
 	# GER
 	SpriteType = {
