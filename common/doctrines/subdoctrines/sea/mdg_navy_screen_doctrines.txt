@@ -165,12 +165,6 @@ support_integrated_operations = {
 			screening_efficiency = 0.10
 		}
 		early_warning = {
-			light_cruiser = {
-				surface_detection = 0.10
-			}
-			mdg_auxiliary = {
-				surface_detection = 0.10
-			}
 			destroyer = {
 				surface_detection = 0.10
 			}
@@ -184,6 +178,12 @@ support_integrated_operations = {
 				surface_detection = 0.10
 			}
 			mdg_hydrofoil = {
+				surface_detection = 0.10
+			}
+			light_cruiser = {
+				surface_detection = 0.10
+			}
+			mdg_auxiliary = {
 				surface_detection = 0.10
 			}
 		}
@@ -460,15 +460,15 @@ anti_aircraft_cruisers = {
 				armor_value = 0.1
 			}
 			destroyer = {
-				max_strength = 0.1
+				max_strength_factor = 0.1
 				max_organisation = 20
 			}
 			mdg_frigate = {
-				max_strength = 0.1
+				max_strength_factor = 0.1
 				max_organisation = 20
 			}
 			mdg_corvette = {
-				max_strength = 0.1
+				max_strength_factor = 0.1
 				max_organisation = 20
 			}
 		}
@@ -525,7 +525,7 @@ screen_support_focus = {
 		maintenance_routines = {
 			support_ship = {
 				max_organisation = 20
-				max_strength = 0.2
+				max_strength_factor = 0.2
 			}
 		}
 		protected_naval_expansion = {
