@@ -134,7 +134,7 @@ equipment_modules = {
 
 		can_convert_from = {
 			module_category = mdg_ship_light_cannon
-			convert_cost_ic = 150
+			convert_cost_ic = 100
 		}
 
 		can_convert_from = {
@@ -188,7 +188,7 @@ equipment_modules = {
 		sfx = sfx_ui_sd_module_turret
 
 		add_stats = {
-			lg_attack = 3.5
+			lg_attack = 3.75
 			build_cost_ic = 150
 		}
 
@@ -224,7 +224,7 @@ equipment_modules = {
 		sfx = sfx_ui_sd_module_turret
 
 		add_stats = {
-			lg_attack = 4.0
+			lg_attack = 4.6
 			build_cost_ic = 150
 		}
 
@@ -260,7 +260,7 @@ equipment_modules = {
 		sfx = sfx_ui_sd_module_turret
 
 		add_stats = {
-			lg_attack = 5.0
+			lg_attack = 5.4
 			build_cost_ic = 150
 		}
 
@@ -298,6 +298,10 @@ equipment_modules = {
 			build_cost_ic = 80
 		}
 
+		build_cost_resources = {
+			steel = 1
+		}
+
 		multiply_stats = {
 			naval_speed = -0.01
 		}
@@ -329,6 +333,10 @@ equipment_modules = {
 			lg_attack = 1.3
 			anti_air_attack = 1.8
 			build_cost_ic = 100
+		}
+
+		build_cost_resources = {
+			steel = 1
 		}
 
 		multiply_stats = {
@@ -371,6 +379,10 @@ equipment_modules = {
 
 		add_average_stats = {
 			lg_armor_piercing = 1.65
+		}
+
+		build_cost_resources = {
+			steel = 1
 		}
 
 		multiply_stats = {

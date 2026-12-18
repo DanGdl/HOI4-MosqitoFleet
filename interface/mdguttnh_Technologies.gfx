@@ -1,0 +1,922 @@
+spriteTypes = {
+
+	### NAVAL TECH ###
+	# FACS
+	# GENERIC
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_fac_9_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_fac_10_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_8.dds"
+	}
+
+
+	# ENG
+	SpriteType = {
+		name = "GFX_ENG_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_8.dds"
+	}
+
+	# GER
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_fac_5_medium" # German Democratic Republic
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_fac_8.dds" # ENG_mdg_fac_8.dds -> Pfeil
+	}
+
+	# ITA
+	SpriteType = {
+		name = "GFX_ITA_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_fac_7.dds"
+	}
+
+	# JAP
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_6.dds"
+	}
+
+	# SOV
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_fac_9_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_fac_10_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_8.dds"
+	}
+
+	# USA (same as generic)
+	SpriteType = {
+		name = "GFX_USA_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_fac_5.dds"
+	}
+
+
+	# CORVETTES
+	# GENERIC
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_corvette_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_corvette_7_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_corvette_8_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_corvette_9_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_corvette_10_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_corvette_5.dds"
+	}
+
+	# France
+	SpriteType = {
+		name = "GFX_FRA_mdg_ship_hull_corvette_7_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_corvette_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mdg_ship_hull_corvette_8_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_corvette_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mdg_ship_hull_corvette_9_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_corvette_9.dds"
+	}
+
+	# ENG
+	#SpriteType = {
+	#	name = "GFX_ENG_mdg_ship_hull_corvette_5_medium"
+	#	texturefile = "gfx/interface/technologies/ENG_mdg_corvette_5.dds"
+	#}
+
+	# GER
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_corvette_5.dds"
+	}
+
+	# ITA
+	SpriteType = {
+		name = "GFX_ITA_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_corvette_5.dds"
+	}
+
+	# JAP
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_corvette_5.dds"
+	}
+
+	# SOV
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_corvette_7_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_corvette_8_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_corvette_9_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_corvette_10_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_10.dds"
+	}
+
+	# USA
+	SpriteType = {
+		name = "GFX_USA_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_corvette_5.dds"
+	}
+
+
+	# FRIGATES
+	# GENERIC
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_frigate_10_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_frigate_10.dds"
+	}
+
+	# France
+	SpriteType = {
+		name = "GFX_FRA_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mdg_ship_hull_frigate_10_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_frigate_10.dds"
+	}
+
+	# ENG (same as generic)
+	#SpriteType = {
+	#	name = "GFX_ENG_mdg_ship_hull_frigate_5_medium"
+	#	texturefile = "gfx/interface/technologies/ENG_mdg_frigate_5.dds"
+	#}
+	#SpriteType = {
+	#	name = "GFX_ENG_mdg_ship_hull_frigate_6_medium"
+	#	texturefile = "gfx/interface/technologies/ENG_mdg_frigate_6.dds"
+	#}
+
+	# GER
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_frigate_9.dds"
+	}
+
+	# ITA
+	SpriteType = {
+		name = "GFX_ITA_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_frigate_9.dds"
+	}
+
+	# JAP
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_frigate_10_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_frigate_10.dds"
+	}
+
+	# SOV
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_9.dds"
+	}
+
+	# USA
+	SpriteType = {
+		name = "GFX_USA_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_9.dds"
+	}
+
+	# Other countries
+	#CORVETTES
+	SpriteType = {
+		name = "GFX_URG_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_corvette_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_DEN_mdg_ship_hull_corvette_7_medium"
+		texturefile = "gfx/interface/technologies/DEN_mdg_corvette_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_PRC_mdg_ship_hull_corvette_7_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_corvette_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_BAN_mdg_ship_hull_corvette_7_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_corvette_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_BRM_mdg_ship_hull_corvette_7_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_corvette_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_mdg_ship_hull_corvette_7_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_corvette_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mdg_ship_hull_corvette_7_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_corvette_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_EGY_mdg_ship_hull_corvette_7_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_corvette_7.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ARG_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_corvette_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_ROM_mdg_ship_hull_corvette_8_medium"
+		texturefile = "gfx/interface/technologies/ROM_mdg_corvette_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_BRA_mdg_ship_hull_corvette_8_medium"
+		texturefile = "gfx/interface/technologies/BRA_mdg_corvette_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_SPR_mdg_ship_hull_corvette_8_medium"
+		texturefile = "gfx/interface/technologies/SPR_mdg_corvette_8.dds"
+	}
+	#SpriteType = {
+	#	name = "GFX_PHI_mdg_ship_hull_corvette_8_medium"
+	#	texturefile = "gfx/interface/technologies/PHI_mdg_corvette_8.dds"
+	#}
+	SpriteType = {
+		name = "GFX_ALG_mdg_ship_hull_corvette_8_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_mdg_ship_hull_corvette_8_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_8.dds"
+	}
+
+	SpriteType = { # + Taiwan & Singapoure
+		name = "GFX_SAU_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_corvette_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_DEN_mdg_ship_hull_corvette_9_medium"
+		texturefile = "gfx/interface/technologies/DEN_mdg_corvette_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_corvette_9_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_INS_mdg_ship_hull_corvette_9_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_9.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_PRC_mdg_ship_hull_corvette_10_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_corvette_10.dds"
+	}
+	SpriteType = {
+		name = "GFX_VIN_mdg_ship_hull_corvette_10_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_10.dds"
+	}
+
+
+	#FRIGATES
+	SpriteType = {
+		name = "GFX_ARG_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_BAN_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_POR_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/FRA_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_URG_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_COL_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_5.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_RAJ_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_NZL_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_HOL_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_SAF_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_MEX_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_BUL_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_INS_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_PRC_mdg_ship_hull_frigate_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_6.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_INS_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_POR_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/POR_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_PER_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_BOL_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_AZR_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_EGY_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_ETH_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_SYR_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_VIN_mdg_ship_hull_frigate_7_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_7.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_BRM_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_VIN_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_ALB_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_BAN_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_EGY_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_SIA_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_PRC_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/PRC_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_POR_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/POR_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mdg_ship_hull_frigate_8_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_frigate_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_RAJ_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/RAJ_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/KOR_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_ARG_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/KOR_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_BRA_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_ROM_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_TUR_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_AST_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_EGY_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_POR_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_SPR_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_BHR_mdg_ship_hull_frigate_9_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_9.dds"
+	}
+
+
+
+	# FACS
+	SpriteType = {
+		name = "GFX_POL_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_EGY_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_IRQ_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_CUB_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_YEM_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOM_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_INS_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_GNA_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mdg_ship_hull_fac_5_medium" # North Korea
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_DEN_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/DEN_mdg_fac_5.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_PRC_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/KOR_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_VIN_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_BUL_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_EGY_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_ANG_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	#SpriteType = {
+	#	name = "GFX_KOR_mdg_ship_hull_fac_6_medium" # North Korea
+	#	texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	#}
+	SpriteType = {
+		name = "GFX_COG_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_GNA_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_GNB_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_YUG_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_CBV_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_ETH_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOM_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_YEM_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_SRL_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_BRM_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_FIN_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_SWE_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/SWE_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_NOR_mdg_ship_hull_fac_6_medium"
+		texturefile = "gfx/interface/technologies/NOR_mdg_fac_6.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ISR_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_KOR_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_PRC_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_POL_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/POL_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_GRE_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_LBA_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAL_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHL_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_ECU_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_SPR_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_fac_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_ARG_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_fac_7.dds"
+	}
+	#SpriteType = {
+	#	name = "GFX_DEN_mdg_ship_hull_fac_7_medium"
+	#	texturefile = "gfx/interface/technologies/ENG_mdg_fac_7.dds"
+	#}
+	SpriteType = {
+		name = "GFX_DEN_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/SWE_mdg_fac_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_SWE_mdg_ship_hull_fac_7_medium"
+		texturefile = "gfx/interface/technologies/SWE_mdg_fac_6.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_ISR_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/ISR_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_SAF_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/ISR_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_EQG_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/ISR_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_CUB_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_ETH_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_VIN_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_PRC_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/CHI_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_CHI_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/CHI_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_ALB_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/CHI_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_PAK_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/CHI_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_TZN_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/CHI_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_ROM_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/ROM_mdg_fac_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_SWE_mdg_ship_hull_fac_8_medium"
+		texturefile = "gfx/interface/technologies/SWE_mdg_fac_6.dds"
+	}
+}

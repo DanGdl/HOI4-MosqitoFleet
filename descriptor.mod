@@ -1,4 +1,4 @@
-version="1.7.21"
+version="1.8.0"
 picture="thumbnail.png"
 tags={
 	"Technologies"
@@ -6,8 +6,9 @@ tags={
 	"Military"
 }
 dependencies={
-	"UTTNH_2.0"
+	"Ultimate Tech Tree: New Horizons 3.0"
+	"MosquitoFleet"
 }
-name="MosquitoFleetUTTNH2"
-supported_version="1.17.*"
+name="MosquitoFleet (compatible with Ultimate Tech Tree: New Horizons 3.0)"
+supported_version="1.20.*"
 remote_file_id="3474956619"

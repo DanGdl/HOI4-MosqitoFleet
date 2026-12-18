@@ -40,9 +40,11 @@ technologies = {
 			ship_light_medium_battery_1
 			ship_heavy_battery_1
 			ship_secondaries_1
-			mdg_ship_light_guns_1
 			mdg_ship_light_cannon_1
+			mdg_ship_light_guns_1
 		}
+
+
 
 		folder = {
 			name = mtgnavalsupportfolder
@@ -73,9 +75,9 @@ technologies = {
 			mio_cat_tech_all_carrier_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -98,10 +100,11 @@ technologies = {
 		enable_equipment_modules = {
 			ship_light_battery_2
 			ship_light_medium_battery_2
-			ship_secondaries_2
-			mdg_ship_light_guns_2
+			ship_secondaries_2			
 			mdg_ship_light_cannon_2
+			mdg_ship_light_guns_2
 		}
+
 
 		folder = {
 			name = mtgnavalsupportfolder
@@ -124,15 +127,15 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 
 	basic_light_shell = {
-
+		
 		research_cost = 0.5
 
 		start_year = 1936
@@ -142,26 +145,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		mdg_boat = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
-		mdg_hydrofoil = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
-		mdg_corvette = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
-		mdg_frigate = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
-		mdg_auxiliary = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
+
 		destroyer = {
 			lg_attack = 0.05
 			lg_armor_piercing = 0.05
@@ -186,10 +170,6 @@ technologies = {
 			lg_attack = 0.05
 			lg_armor_piercing = 0.05
 		}
-		mdg_mac = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
 
 		folder = {
 			name = mtgnavalsupportfolder
@@ -211,11 +191,35 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
+		mdg_auxiliary = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
+		mdg_corvette = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
+		mdg_fac = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
+		mdg_frigate = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
+		mdg_hydrofoil = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
+		mdg_mac = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
 	}
 
 	improved_light_battery = {
@@ -241,8 +245,8 @@ technologies = {
 		enable_equipment_modules = {
 			ship_light_battery_3
 			ship_light_medium_battery_3
-			mdg_ship_light_guns_3
 			mdg_ship_light_cannon_3
+			mdg_ship_light_guns_3
 		}
 
 
@@ -268,9 +272,9 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -286,26 +290,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		mdg_boat = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
-		mdg_hydrofoil = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
-		mdg_corvette = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
-		mdg_frigate = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
-		mdg_auxiliary = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
 		destroyer = {
 			lg_attack = 0.05
 			lg_armor_piercing = 0.05
@@ -330,10 +314,6 @@ technologies = {
 			lg_attack = 0.05
 			lg_armor_piercing = 0.05
 		}
-		mdg_mac = {
-			lg_attack = 0.05
-			lg_armor_piercing = 0.05
-		}
 
 		folder = {
 			name = mtgnavalsupportfolder
@@ -355,11 +335,35 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
+		mdg_auxiliary = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
+		mdg_corvette = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
+		mdg_fac = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
+		mdg_frigate = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
+		mdg_hydrofoil = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
+		mdg_mac = {
+			lg_armor_piercing = 0.05
+			lg_attack = 0.05
+		}
 	}
 
 	advanced_light_battery = {
@@ -371,8 +375,8 @@ technologies = {
 		enable_equipment_modules = {
 			ship_light_battery_4
 			ship_light_medium_battery_4
-			mdg_ship_light_guns_4
 			mdg_ship_light_cannon_4
+			mdg_ship_light_guns_4
 		}
 
 		path = {
@@ -383,7 +387,6 @@ technologies = {
 			leads_to_tech = light_battery60
 			research_cost_coeff = 1
 		}
-
 		on_research_complete = {
 			custom_effect_tooltip = light_battery_advice_tt
 		}
@@ -410,38 +413,37 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 
 	light_battery60 = {
-
+		
 		research_cost = 1
 
 		start_year = 1960
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_60_light_battery
 			ship_60_light_battery_dp
-			mdg_ship_light_guns_5
 			mdg_ship_light_cannon_5
 			mdg_ship_light_cannon_dp_5
-
+			mdg_ship_light_guns_5
 		}
-
+		
 		path = {
 			leads_to_tech = light_battery70
 			research_cost_coeff = 1
 		}
-
+	
 		folder = {
 			name = mtgnavalsupportfolder
 			position = { x = -3 y = 28 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -452,7 +454,7 @@ technologies = {
 			#DATE
 			modifier = { factor = 0 date < 1955.1.1 }
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -461,36 +463,35 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
     light_battery70 = {
-
+		
 		research_cost = 1
 
 		start_year = 1970
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_70_light_battery
 			ship_70_light_battery_dp
-			mdg_ship_light_guns_6
 			mdg_ship_light_cannon_6
 			mdg_ship_light_cannon_dp_6
+			mdg_ship_light_guns_6
 		}
-
+		
 		path = {
 			leads_to_tech = light_battery80
 			research_cost_coeff = 1
 		}
-
 		folder = {
 			name = mtgnavalsupportfolder
 			position = { x = -3 y = 31 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -501,7 +502,7 @@ technologies = {
 			#DATE
 			modifier = { factor = 0 date < 1965.1.1 }
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -510,35 +511,36 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 	light_battery80 = {
+		
 		research_cost = 1
 
 		start_year = 1980
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_80_light_battery
 			ship_80_light_battery_dp
-			mdg_ship_light_guns_7
 			mdg_ship_light_cannon_7
 			mdg_ship_light_cannon_dp_7
+			mdg_ship_light_guns_7
 		}
-
+		
 		path = {
 			leads_to_tech = light_battery90
 			research_cost_coeff = 1
 		}
-
+		
 		folder = {
 			name = mtgnavalsupportfolder
 			position = { x = -3 y = 34 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -549,7 +551,7 @@ technologies = {
 			#DATE
 			modifier = { factor = 0 date < 1975.1.1 }
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -558,30 +560,29 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 	light_battery90 = {
-
+		
 		research_cost = 1
 
 		start_year = 1990
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_90_light_battery
 			ship_90_light_battery_dp
 			mdg_ship_light_cannon_8
 			mdg_ship_light_cannon_dp_8
 		}
-
 		folder = {
 			name = mtgnavalsupportfolder
 			position = { x = -3 y = 37 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -592,7 +593,7 @@ technologies = {
 			#DATE
 			modifier = { factor = 0 date < 1985.1.1 }
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -601,25 +602,25 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 
 	ship_light_ASM_battery_1 = {
-
+		
 		research_cost = 1
 
 		start_year = 1955
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_light_ASM_battery_1
 		}
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_sam_missile_battery_1
 		}
-
+		
 		path = {
 			leads_to_tech = ship_light_ASM_battery_2
 			research_cost_coeff = 1
@@ -628,8 +629,8 @@ technologies = {
 		path = {
 			leads_to_tech = ship_heavy_ASM_battery_1
 			research_cost_coeff = 0.7
-		}
-
+		}		
+		
 		dependencies = {
 			sp_rockets_dual_chamber_rocket_engine_1 = 1
 		}
@@ -638,7 +639,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = -1 y = 25 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -646,7 +647,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -655,26 +656,29 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 	ship_light_ASM_battery_2 = {
-
+		
 		research_cost = 1
 
 		start_year = 1960
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_light_ASM_battery_2
 		}
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_sam_missile_battery_2
 		}
 		path = {
 			leads_to_tech = ship_light_ASM_battery_3
 			research_cost_coeff = 1
 		}		
-
+		
 		dependencies = {
 			sp_rockets_dual_chamber_rocket_engine_1 = 1
 		}
@@ -683,7 +687,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = -1 y = 28 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -691,7 +695,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -700,26 +704,29 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 	ship_light_ASM_battery_3 = {
-
+		
 		research_cost = 1
 
 		start_year = 1970
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_light_ASM_battery_3
 		}
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_sam_missile_battery_3
 		}
 		path = {
 			leads_to_tech = ship_light_ASM_battery_4
 			research_cost_coeff = 1
 		}		
-
+		
 		dependencies = {
 			sp_rockets_dual_chamber_rocket_engine_1 = 1
 		}
@@ -728,7 +735,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = -1 y = 31 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -736,7 +743,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -745,30 +752,33 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 	ship_light_ASM_battery_4 = {
-
+		
 		research_cost = 1
 
 		start_year = 1980
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_light_ASM_battery_4
 		}
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_sam_missile_battery_4
 		}
 		path = {
 			leads_to_tech = ship_light_ASM_battery_5
 			research_cost_coeff = 1
-		}
+		}	
 		path = {
 			leads_to_tech = ship_ciws_1
 			research_cost_coeff = 1
-		}
-
+		}		
+		
 		dependencies = {
 			sp_rockets_dual_chamber_rocket_engine_1 = 1
 		}
@@ -777,7 +787,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = -1 y = 34 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -785,7 +795,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -794,24 +804,27 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 	ship_light_ASM_battery_5 = {
-
+		
 		research_cost = 1
 
 		start_year = 1990
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_light_ASM_battery_5
-		}
-		enable_equipment_modules = {
+		}	
+		enable_equipment_modules = { 
 			ship_depth_charge_10
-		}
-		enable_equipment_modules = {
+		}		
+		enable_equipment_modules = { 
 			ship_sam_missile_battery_5
-		}
+		}		
 		dependencies = {
 			sp_rockets_dual_chamber_rocket_engine_1 = 1
 		}
@@ -820,7 +833,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = -1 y = 37 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -828,7 +841,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -837,16 +850,19 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 	ship_ciws_1 = {
-
+		
 		research_cost = 1
 
 		start_year = 1980
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_ciws_1
 		}
 		path = {
@@ -862,7 +878,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 1 y = 34 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -870,7 +886,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -879,19 +895,22 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
-	}
+	}	
 	ship_ciws_2 = {
-
+		
 		research_cost = 1
 
 		start_year = 1990
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_ciws_2
-		}
-
+		}		
+		
 		dependencies = {
 			sp_rockets_dual_chamber_rocket_engine_1 = 1
 		}
@@ -900,7 +919,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 1 y = 37 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -908,7 +927,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -917,6 +936,9 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -1195,6 +1217,7 @@ technologies = {
 		}
 		special_project_specialization = { specialization_naval }
 	}
+
 	improved_heavy_battery = {
 
 		research_cost = 1
@@ -1294,6 +1317,7 @@ technologies = {
 		}
 		special_project_specialization = { specialization_naval }
 	}
+
 	basic_heavy_shell = {
 
 		research_cost = 0.5
@@ -1339,6 +1363,7 @@ technologies = {
 		}
 		special_project_specialization = { specialization_naval }
 	}
+
 	improved_heavy_shell = {
 
 		research_cost = 0.5
@@ -1385,15 +1410,15 @@ technologies = {
 	}
 
 	ship_heavy_ASM_battery_1 = {
-
+		
 		research_cost = 1
 
 		start_year = 1955
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_heavy_ASM_battery_1
 		}
-
+	
 		path = {
 			leads_to_tech = ship_heavy_ASM_battery_2
 			research_cost_coeff = 1
@@ -1402,8 +1427,8 @@ technologies = {
 		path = {
 			leads_to_tech = ship_light_ASM_battery_1
 			research_cost_coeff = 0.7
-		}
-
+		}		
+		
 		dependencies = {
 			sp_rockets_dual_chamber_rocket_engine_1 = 1
 		}
@@ -1412,7 +1437,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 3 y = 25 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -1420,7 +1445,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -1428,22 +1453,22 @@ technologies = {
 		}
 		special_project_specialization = { specialization_naval }
 	}
-
+	
 	ship_heavy_ASM_battery_2 = {
-
+		
 		research_cost = 1
 
 		start_year = 1960
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_heavy_ASM_battery_2
 		}
-
+		
 		path = {
 			leads_to_tech = ship_heavy_ASM_battery_3
 			research_cost_coeff = 1
-		}
-
+		}		
+		
 		dependencies = {
 			sp_rockets_dual_chamber_rocket_engine_1 = 1
 		}
@@ -1452,7 +1477,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 3 y = 28 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -1460,7 +1485,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -1468,22 +1493,22 @@ technologies = {
 		}
 		special_project_specialization = { specialization_naval }
 	}
-
+	
 	ship_heavy_ASM_battery_3 = {
-
+		
 		research_cost = 1
 
 		start_year = 1970
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_heavy_ASM_battery_3
 		}
-
+		
 		path = {
 			leads_to_tech = ship_heavy_ASM_battery_4
 			research_cost_coeff = 1
-		}
-
+		}		
+		
 		dependencies = {
 			sp_rockets_dual_chamber_rocket_engine_1 = 1
 		}
@@ -1492,7 +1517,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 3 y = 31 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -1500,7 +1525,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -1508,22 +1533,22 @@ technologies = {
 		}
 		special_project_specialization = { specialization_naval }
 	}
-
+	
 	ship_heavy_ASM_battery_4 = {
-
+		
 		research_cost = 1
 
 		start_year = 1980
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_heavy_ASM_battery_4
 		}
-
+		
 		path = {
 			leads_to_tech = ship_heavy_ASM_battery_5
 			research_cost_coeff = 1
-		}
-
+		}		
+		
 		dependencies = {
 			sp_rockets_dual_chamber_rocket_engine_1 = 1
 		}
@@ -1532,7 +1557,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 3 y = 34 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -1540,7 +1565,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -1549,15 +1574,15 @@ technologies = {
 		special_project_specialization = { specialization_naval }
 	}
 	ship_heavy_ASM_battery_5 = {
-
+		
 		research_cost = 1
 
 		start_year = 1990
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_heavy_ASM_battery_5
-		}
-
+		}		
+		
 		dependencies = {
 			sp_rockets_dual_chamber_rocket_engine_1 = 1
 		}
@@ -1566,7 +1591,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 3 y = 37 }
 		}
-
+		
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -1574,7 +1599,7 @@ technologies = {
 				factor = 20
 			}
 		}
-
+		
 		categories = {
 			naval_artillery
 			naval_equipment
@@ -1582,7 +1607,7 @@ technologies = {
 		}
 		special_project_specialization = { specialization_naval }
 	}
-
+	
 
 	basic_dp_light_battery = {
 
@@ -1595,8 +1620,8 @@ technologies = {
 			dp_ship_secondaries_2
 			dp_light_battery_1
 			dp_ship_secondaries_1
-			mdg_ship_light_cannon_dp_2
 			mdg_ship_light_cannon_dp_1
+			mdg_ship_light_cannon_dp_2
 		}
 
 		path = {
@@ -1634,9 +1659,9 @@ technologies = {
 			mio_cat_tech_all_carrier_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -1688,9 +1713,9 @@ technologies = {
 			mio_cat_tech_all_carrier_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -1742,9 +1767,9 @@ technologies = {
 			mio_cat_tech_all_carrier_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -1792,9 +1817,9 @@ technologies = {
 	#}
 
 ###  ##  ###  ###  ### ###   ##      #   #  ##  ###   ##  ### ###  ###
- #  #  # #  # #  # #   #  # #  #     #   # #  # #  # #  # #   #  # #
- #  #  # ###  ###  ##  #  # #  #     # # # #### ###  #### ##  ###  ##
- #  #  # #  # #    #   #  # #  #     # # # #  # #  # #  # #   #  # #
+ #  #  # #  # #  # #   #  # #  #     #   # #  # #  # #  # #   #  # #  
+ #  #  # ###  ###  ##  #  # #  #     # # # #### ###  #### ##  ###  ## 
+ #  #  # #  # #    #   #  # #  #     # # # #  # #  # #  # #   #  # #  
  #   ##  #  # #    ### ###   ##       # #  #  # #  # #  # #   #  # ###
 
 	basic_torpedo = {
@@ -1847,11 +1872,11 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_ssm_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
-			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
 			mio_cat_tech_all_submarine_and_modules #Not really Sub but unlocks tech improving Subs torpedo stuff later
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
+			mio_cat_tech_all_mdg_ssm_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -1892,24 +1917,8 @@ technologies = {
 		heavy_cruiser = {
 			torpedo_attack = 0.2
 		}
-		mdg_boat = {
-			torpedo_attack = 0.2
-		}
-		mdg_hydrofoil = {
-			torpedo_attack = 0.2
-		}
-		mdg_corvette = {
-			torpedo_attack = 0.2
-		}
-		mdg_frigate = {
-			torpedo_attack = 0.2
-		}
-		mdg_auxiliary = {
-			torpedo_attack = 0.2
-		}
-		mdg_midget_submarine = {
-			torpedo_attack = 0.2
-		}
+
+
 
 		folder = {
 			name = mtgnavalsupportfolder
@@ -1944,12 +1953,30 @@ technologies = {
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
 			mio_cat_tech_all_submarine_and_modules
-			mio_cat_tech_all_mdg_ssm_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
+			mio_cat_tech_all_mdg_ssm_and_modules
 		}
 		special_project_specialization = { specialization_naval }
+		mdg_auxiliary = {
+			torpedo_attack = 0.2
+		}
+		mdg_corvette = {
+			torpedo_attack = 0.2
+		}
+		mdg_fac = {
+			torpedo_attack = 0.2
+		}
+		mdg_frigate = {
+			torpedo_attack = 0.2
+		}
+		mdg_hydrofoil = {
+			torpedo_attack = 0.2
+		}
+		mdg_midget_submarine = {
+			torpedo_attack = 0.2
+		}
 	}
 
 	homing_torpedo = {
@@ -1963,25 +1990,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		start_year = 1942
-
-		mdg_boat = {
-			naval_torpedo_hit_chance_factor = 0.1
-		}
-		mdg_hydrofoil = {
-			naval_torpedo_hit_chance_factor = 0.1
-		}
-		mdg_corvette = {
-			naval_torpedo_hit_chance_factor = 0.1
-		}
-		mdg_frigate = {
-			naval_torpedo_hit_chance_factor = 0.1
-		}
-		mdg_auxiliary = {
-			naval_torpedo_hit_chance_factor = 0.1
-		}
-		mdg_midget_submarine = {
-			torpedo_attack = 0.2
-		}
 		destroyer = {
 			naval_torpedo_hit_chance_factor = 0.1
 		}
@@ -2025,12 +2033,30 @@ technologies = {
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
 			mio_cat_tech_all_submarine_and_modules
-			mio_cat_tech_all_mdg_ssm_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
+			mio_cat_tech_all_mdg_ssm_and_modules
 		}
 		special_project_specialization = { specialization_naval }
+		mdg_auxiliary = {
+			naval_torpedo_hit_chance_factor = 0.1
+		}
+		mdg_corvette = {
+			naval_torpedo_hit_chance_factor = 0.1
+		}
+		mdg_fac = {
+			naval_torpedo_hit_chance_factor = 0.1
+		}
+		mdg_frigate = {
+			naval_torpedo_hit_chance_factor = 0.1
+		}
+		mdg_hydrofoil = {
+			naval_torpedo_hit_chance_factor = 0.1
+		}
+		mdg_midget_submarine = {
+			torpedo_attack = 0.2
+		}
 	}
 
 	#electric_torpedo = {
@@ -2092,7 +2118,7 @@ technologies = {
 			ship_torpedo_2
 			ship_torpedo_sub_2			
 		}
-
+		
 
 
 		folder = {
@@ -2115,9 +2141,9 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -2126,6 +2152,7 @@ technologies = {
 		research_cost = 1.5
 
 		start_year = 1940
+
 
 		path = {
 			leads_to_tech = homing_torpedo
@@ -2140,7 +2167,7 @@ technologies = {
 			ship_torpedo_3
 			ship_torpedo_sub_3			
 		}
-
+		
 
 
 		folder = {
@@ -2163,12 +2190,13 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
+
 	modern_ship_torpedo_launcher = {
 
 		research_cost = 1.5
@@ -2210,12 +2238,15 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 
 	ship_torpedo_launcher_5 = {
-
+		
 		research_cost = 1
 
 		start_year = 1950
@@ -2225,11 +2256,11 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		enable_equipment_modules = {
+		enable_equipment_modules = { 
 			ship_torpedo_sub_5
 			ship_torpedo_5
 		}
-
+		
 		on_research_complete = {
 			custom_effect_tooltip = torpedo_advice_tt
 		}
@@ -2239,7 +2270,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 0 y = 22 }
 		}
-
+		
 		ai_will_do = {
 			factor = 2
 			modifier = {
@@ -2247,14 +2278,17 @@ technologies = {
 				factor = 5
 			}
 		}
-
+		
 		categories = {
 			naval_equipment
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 	}
-
+	
 	ship_torpedo_launcher_6 = {
-
+		
 		research_cost = 1
 
 		start_year = 1955
@@ -2263,11 +2297,11 @@ technologies = {
 			leads_to_tech = ship_torpedo_launcher_7
 			research_cost_coeff = 1
 		}
-
-		enable_equipment_modules = {
+		
+		enable_equipment_modules = { 
 			ship_torpedo_sub_6
 		}
-
+		
 		on_research_complete = {
 			custom_effect_tooltip = torpedo_advice_tt
 		}
@@ -2277,7 +2311,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 0 y = 25 }
 		}
-
+		
 		ai_will_do = {
 			factor = 2
 			modifier = {
@@ -2285,7 +2319,7 @@ technologies = {
 				factor = 5
 			}
 		}
-
+		
 		categories = {
 			naval_equipment
 			ship_modules_tech
@@ -2293,24 +2327,27 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
-
+	
 	ship_torpedo_launcher_7 = {
-
+		
 		research_cost = 1
 
 		start_year = 1960
 
-
-		enable_equipment_modules = {
+		
+		enable_equipment_modules = { 
 			ship_torpedo_sub_7
 		}
 		path = {
 			leads_to_tech = ship_torpedo_launcher_8
 			research_cost_coeff = 1
-		}
+		}		
 		on_research_complete = {
 			custom_effect_tooltip = torpedo_advice_tt
 		}
@@ -2320,7 +2357,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 0 y = 28 }
 		}
-
+		
 		ai_will_do = {
 			factor = 2
 			modifier = {
@@ -2328,7 +2365,7 @@ technologies = {
 				factor = 5
 			}
 		}
-
+		
 		categories = {
 			naval_equipment
 			ship_modules_tech
@@ -2336,24 +2373,27 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
-
+	
 	ship_torpedo_launcher_8 = {
-
+		
 		research_cost = 1
 
 		start_year = 1970
 
-
-		enable_equipment_modules = {
+		
+		enable_equipment_modules = { 
 			ship_torpedo_sub_8
 		}
 		path = {
 			leads_to_tech = ship_torpedo_launcher_9
 			research_cost_coeff = 1
-		}
+		}		
 		on_research_complete = {
 			custom_effect_tooltip = torpedo_advice_tt
 		}
@@ -2363,7 +2403,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 0 y = 31 }
 		}
-
+		
 		ai_will_do = {
 			factor = 2
 			modifier = {
@@ -2371,7 +2411,7 @@ technologies = {
 				factor = 5
 			}
 		}
-
+		
 		categories = {
 			naval_equipment
 			ship_modules_tech
@@ -2379,24 +2419,27 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
-
+	
 	ship_torpedo_launcher_9 = {
-
+		
 		research_cost = 1
 
 		start_year = 1980
 
-		enable_equipment_modules = {
+		
+		enable_equipment_modules = { 
 			ship_torpedo_sub_9
 		}
 		path = {
 			leads_to_tech = ship_torpedo_launcher_10
 			research_cost_coeff = 1
-		}
-
+		}		
 		on_research_complete = {
 			custom_effect_tooltip = torpedo_advice_tt
 		}
@@ -2406,7 +2449,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 0 y = 34 }
 		}
-
+		
 		ai_will_do = {
 			factor = 2
 			modifier = {
@@ -2414,7 +2457,7 @@ technologies = {
 				factor = 5
 			}
 		}
-
+		
 		categories = {
 			naval_equipment
 			ship_modules_tech
@@ -2422,19 +2465,23 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
 	ship_torpedo_launcher_10 = {
-
+		
 		research_cost = 1
 
 		start_year = 1990
 
-		enable_equipment_modules = {
+		
+		enable_equipment_modules = { 
 			ship_torpedo_sub_10
 		}
-
+		
 		on_research_complete = {
 			custom_effect_tooltip = torpedo_advice_tt
 		}
@@ -2444,7 +2491,7 @@ technologies = {
 			name = mtgnavalsupportfolder
 			position = { x = 0 y = 37 }
 		}
-
+		
 		ai_will_do = {
 			factor = 2
 			modifier = {
@@ -2452,7 +2499,7 @@ technologies = {
 				factor = 5
 			}
 		}
-
+		
 		categories = {
 			naval_equipment
 			ship_modules_tech
@@ -2460,6 +2507,9 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
+			mio_cat_tech_all_mdg_corvette_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -2508,6 +2558,18 @@ technologies = {
 				has_war = yes
 				factor = 2
 			}
+
+			modifier = {
+				factor = 0
+				original_tag = GER
+				NOT = { has_completed_focus = GER_plan_z }
+			}
+
+			modifier = {
+				factor = 0
+				original_tag = SOV
+				NOT = { has_completed_focus = SOV_expand_the_red_fleet }
+			}
 		}
 
 		categories = {
@@ -2519,9 +2581,9 @@ technologies = {
 			mio_cat_tech_all_carrier_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_ssm_and_modules
 		}
 		special_project_specialization = { specialization_naval }
@@ -2570,9 +2632,9 @@ technologies = {
 			mio_cat_tech_all_carrier_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_ssm_and_modules
 		}
 		special_project_specialization = { specialization_naval }
@@ -2622,9 +2684,9 @@ technologies = {
 			mio_cat_tech_all_carrier_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_ssm_and_modules
 		}
 		special_project_specialization = { specialization_naval }
@@ -2645,7 +2707,6 @@ technologies = {
 			leads_to_tech = fire_control_methods_2
 			research_cost_coeff = 1
 		}
-
 		battleship = {
 			lg_attack = 0.05
 			hg_attack = 0.05
@@ -2654,7 +2715,6 @@ technologies = {
 			lg_attack = 0.05
 			hg_attack = 0.05
 		}
-
 		xp_research_type = navy
 		xp_boost_cost = 50
 		xp_research_bonus = 1.50
@@ -2677,6 +2737,18 @@ technologies = {
 				tag = JAP
 				factor = 5
 			}
+
+			modifier = {
+				factor = 0
+				original_tag = GER
+				NOT = { has_completed_focus = GER_plan_z }
+			}
+
+			modifier = {
+				factor = 0
+				original_tag = SOV
+				NOT = { has_completed_focus = SOV_expand_the_red_fleet }
+			}
 		}
 
 		categories = {
@@ -2686,9 +2758,9 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules #Not really but for further tech
 			mio_cat_tech_all_cruiser_and_modules #Not really but for further tech
 			mio_cat_tech_all_destroyer_and_modules #Not really but for further tech
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -2739,9 +2811,9 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules #Not really but for further tech
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules #Not really but for further tech
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -2765,28 +2837,7 @@ technologies = {
 			lg_attack = 0.1
 			hg_attack = 0.1
 		}
-
-		mdg_auxiliary = {
-			lg_attack = 0.1
-			hg_attack = 0.1
-		}
 		destroyer = {
-			lg_attack = 0.05
-			hg_attack = 0.05
-		}
-		mdg_frigate = {
-			lg_attack = 0.05
-			hg_attack = 0.05
-		}
-		mdg_corvette = {
-			lg_attack = 0.05
-			hg_attack = 0.05
-		}
-		mdg_hydrofoil = {
-			lg_attack = 0.05
-			hg_attack = 0.05
-		}
-		mdg_boat = {
 			lg_attack = 0.05
 			hg_attack = 0.05
 		}
@@ -2817,11 +2868,31 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
+		mdg_auxiliary = {
+			hg_attack = 0.1
+			lg_attack = 0.1
+		}
+		mdg_corvette = {
+			hg_attack = 0.05
+			lg_attack = 0.05
+		}
+		mdg_fac = {
+			hg_attack = 0.05
+			lg_attack = 0.05
+		}
+		mdg_frigate = {
+			hg_attack = 0.05
+			lg_attack = 0.05
+		}
+		mdg_hydrofoil = {
+			hg_attack = 0.05
+			lg_attack = 0.05
+		}
 	}
 
 
@@ -2888,9 +2959,9 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -3030,9 +3101,9 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -3045,25 +3116,17 @@ technologies = {
 
 		naval_mines_effect_reduction = 0.5
 
-		mdg_boat = {
-			sub_detection = 0.1
-		}
-		mdg_corvette = {
-			sub_detection = 0.1
-		}
-		mdg_frigate = {
-			sub_detection = 0.1
-		}
+
 		destroyer = {
 			sub_detection = 0.1
-		}
+			}
 		light_cruiser = {
 			sub_detection = 0.1
-		}
+			}
 		heavy_cruiser = {
 			sub_detection = 0.1
-		}
-
+			}
+			
 		folder = {
 			name = mtgnavalsupportfolder
 			position = { x = 1 y = 10 }
@@ -3092,12 +3155,21 @@ technologies = {
 			mio_cat_tech_all_carrier_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_ssm_and_modules
 		}
 		special_project_specialization = { specialization_naval }
+		mdg_corvette = {
+			sub_detection = 0.1
+		}
+		mdg_fac = {
+			sub_detection = 0.1
+		}
+		mdg_frigate = {
+			sub_detection = 0.1
+		}
 	}
 
 	advanced_naval_mines = {
@@ -3152,9 +3224,9 @@ technologies = {
 			mio_cat_tech_all_screen_ship_and_modules
 			mio_cat_tech_all_cruiser_and_modules
 			mio_cat_tech_all_destroyer_and_modules
-			mio_cat_tech_all_mdg_frigate_and_modules
 			mio_cat_tech_all_mdg_corvette_and_modules
-			mio_cat_tech_all_mdg_boat_and_modules
+			mio_cat_tech_all_mdg_fac_and_modules
+			mio_cat_tech_all_mdg_frigate_and_modules
 		}
 		special_project_specialization = { specialization_naval }
 	}
@@ -3207,6 +3279,7 @@ technologies = {
 		allow_branch = {
 			has_dlc = "By Blood Alone"
 		}
+
 
 		research_cost = 1
 
@@ -3362,12 +3435,12 @@ technologies = {
 		path = {
 			leads_to_tech = mtg_landing_craft
 			research_cost_coeff = 1
-		}
+		}	
 
 		path = {
 			leads_to_tech = sp_multi_product_supply_ships
 			research_cost_coeff = 1
-		}
+		}	
 
 		research_cost = 1.5
 		start_year = 1922
@@ -3470,7 +3543,7 @@ technologies = {
 						OR = {
 							has_capitulated = yes
 							exists = no
-		                    			is_subject_of = JAP
+		                    is_subject_of = JAP
 						}
 					}
 				}
@@ -3571,7 +3644,7 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		force_use_small_tech_layout = yes
-		is_special_project_tech = yes
+		is_special_project_tech = yes	
 		xp_research_type = navy
 		xp_boost_cost = 75
 		xp_research_bonus = 1.75
@@ -3585,7 +3658,7 @@ technologies = {
 		folder = {
 			name = naval_folder
 			position = { x = 1 y = 10 }
-		}
+		}		
 
 		categories = {
 			naval_equipment
@@ -3604,10 +3677,10 @@ technologies = {
 		}
 
 		underway_replenishment_range = 0.25
-		underway_replenishment_convoy_cost = -0.2
-
+		underway_replenishment_convoy_cost = -0.2	
+		
 		force_use_small_tech_layout = yes
-		is_special_project_tech = yes
+		is_special_project_tech = yes		
 		xp_research_type = navy
 		xp_boost_cost = 75
 		xp_research_bonus = 1.5
@@ -3621,13 +3694,13 @@ technologies = {
 		folder = {
 			name = naval_folder
 			position = { x = 1 y = 17 }
-		}
+		}		
 
 		categories = {
 			naval_equipment
 			tp_tech
 		}
-		special_project_specialization = { specialization_naval }
+		special_project_specialization = { specialization_naval }	
 	}
 
 	#### SUPPORT & REPAIR SHIPS ####

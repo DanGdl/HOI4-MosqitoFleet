@@ -15,7 +15,7 @@ script_enum_advisor_slot_type = {
 	political_advisor
 }
 
-script_enum_equipment_stat = {	
+script_enum_equipment_stat = {
 								#Viktors note for modders and future CDs: If you want to use a stat in the MIOs it has to be in the equipment category itself, not on the battalion level. So stuff like defense works because its contained within the equipment, but stuff like recon will not work because its owned by the battalion. Adding stuff like recon will not throw an error, but it will _not_ work. Moving stats to the equipment level from the bat-level might fix this if you are brave enough, but it is very risk and might break other stuff. Ive commented what is currently on the battalion level below and should not be used with MIOs.
 
 	default_morale 					#Cannot be used with MIOS
@@ -77,7 +77,8 @@ script_enum_equipment_stat = {
 	railway_gun_hours_between_redistribution
 	max_organisation			#Cannot be used with MIOS
 	max_strength				##Cannot be used with MIOS
-	maximum_speed	
+	max_strength_factor			#Sub-unit bonuses only. Cannot be used with MIOS, equipment definitions, modules, equipment_bonus, battalion_mult or railway guns
+	maximum_speed
 	armor_value
 	ap_attack
 	reliability
@@ -322,6 +323,7 @@ script_enum_equipment_bonus_type = {
 	heavy_mechanized_equipment_4
 	heavy_mechanized_equipment_5
 	amechanized_equipment
+	amechanized_equipment_0
 	amechanized_equipment_1
 	amechanized_equipment_2
 	amechanized_equipment_3
@@ -551,6 +553,12 @@ script_enum_equipment_bonus_type = {
 	train_equipment_8
 	small_plane_cas_airframe
 	cv_small_plane_cas_airframe
+	helicopter_land_naval_airframe
+	helicopter_land_naval_airframe_0
+	helicopter_land_naval_airframe_1
+	helicopter_land_naval_airframe_2
+	helicopter_land_naval_airframe_3
+	helicopter_land_naval_airframe_4
 	small_plane_naval_bomber_airframe
 	cv_small_plane_naval_bomber_airframe
 	small_plane_suicide_airframe
@@ -725,7 +733,6 @@ script_enum_equipment_bonus_type = {
 	modern_tank_artillery_chassis_7
 	modern_tank_artillery_chassis_8
 	modern_tank_artillery_chassis_9
-
 	light_tank_aa_chassis_0
 	light_tank_aa_chassis_1
 	light_tank_aa_chassis_2
@@ -914,19 +921,21 @@ script_enum_equipment_bonus_type = {
 	amphibious_tank_equipment_5
 	amphibious_tank_equipment_6
 	supersonic_fighter_equipment_1
+	railway_gun_equipment_2
+	railway_gun_equipment_3
 
-	mdg_boat
-	mdg_ship_hull_boat
-	mdg_ship_hull_boat_1
-	mdg_ship_hull_boat_2
-	mdg_ship_hull_boat_3
-	mdg_ship_hull_boat_4
-	mdg_ship_hull_boat_5
-	mdg_ship_hull_boat_6
-	mdg_ship_hull_boat_7
-	mdg_ship_hull_boat_8
-	mdg_ship_hull_boat_9
-	mdg_ship_hull_boat_10
+	mdg_fac
+	mdg_ship_hull_fac
+	mdg_ship_hull_fac_1
+	mdg_ship_hull_fac_2
+	mdg_ship_hull_fac_3
+	mdg_ship_hull_fac_4
+	mdg_ship_hull_fac_5
+	mdg_ship_hull_fac_6
+	mdg_ship_hull_fac_7
+	mdg_ship_hull_fac_8
+	mdg_ship_hull_fac_9
+	mdg_ship_hull_fac_10
 
 	mdg_corvette
 	mdg_ship_hull_corvette

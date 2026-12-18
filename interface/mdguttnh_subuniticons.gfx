@@ -1,0 +1,26 @@
+spriteTypes = {
+
+	#############################################################################
+	### Large ships images used in NAVAL-COMBAT-VIEW and SELECTED-FLEETS-VIEW ###
+
+	spriteType = { name = "GFX_unit_mdg_fac_5_icon_medium"					texturefile = "gfx/interface/navalcombat/ships/mdg_fac.dds"			noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_fac_6_icon_medium"					texturefile = "gfx/interface/navalcombat/ships/mdg_fac.dds"			noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_fac_7_icon_medium"					texturefile = "gfx/interface/navalcombat/ships/mdg_fac.dds"			noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_fac_8_icon_medium"					texturefile = "gfx/interface/navalcombat/ships/mdg_fac.dds"			noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_fac_9_icon_medium"					texturefile = "gfx/interface/navalcombat/ships/mdg_fac.dds"			noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_fac_10_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_fac.dds"			noOfFrames = 2 }
+
+	spriteType = { name = "GFX_unit_mdg_frigate_5_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_frigate.dds"			noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_frigate_6_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_frigate.dds"			noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_frigate_7_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_frigate.dds"			noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_frigate_8_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_frigate.dds"			noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_frigate_9_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_frigate.dds"			noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_frigate_10_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_frigate.dds"			noOfFrames = 2 }
+
+	spriteType = { name = "GFX_unit_mdg_corvette_5_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_corvette.dds"		noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_corvette_6_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_corvette.dds"		noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_corvette_7_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_corvette.dds"		noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_corvette_8_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_corvette.dds"		noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_corvette_9_icon_medium"				texturefile = "gfx/interface/navalcombat/ships/mdg_corvette.dds"		noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mdg_corvette_10_icon_medium"			texturefile = "gfx/interface/navalcombat/ships/mdg_corvette.dds"		noOfFrames = 2 }
+}

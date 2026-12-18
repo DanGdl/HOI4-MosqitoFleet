@@ -1,0 +1,1128 @@
+# AI Ship Designs: fast attack craft of tiers 5-10 (hulls added for UTTNH3).
+# Every group mirrors a group of MosquitoFleet (common/ai_equipment/mdg_*.txt): same countries, role and group priority.
+# Groups are inert until ship_hull_light_5. Design priority is twice the highest one of the mirrored group, so tiers 5+ win over 1-4;
+# the previous tier stays as a fallback (x0.25) while the modules of the new one are not researched yet.
+
+# mirrors mdg_facs from mdg_fac.txt
+uttnh_generic_screen_fac = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+	}
+
+	roles = {
+		naval_screen_fac
+	}
+
+	priority = {
+		factor = 2650
+		modifier = {
+			factor = 2
+			is_major = no
+		}
+		modifier = {
+			factor = 0
+			NOT = {
+				has_tech = ship_hull_light_5
+			}
+		}
+		modifier = {
+			factor = 2
+			has_tech = ship_hull_light_5
+		}
+	}
+
+	screen_fac_5 = {
+		priority = {
+			factor = 600
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_6
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_5
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 8000
+
+			type = mdg_ship_hull_fac_5
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_torpedo
+			light_ship_engine
+		}
+	}
+
+	screen_fac_6 = {
+		priority = {
+			factor = 600
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_7
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_6
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 10000
+
+			type = mdg_ship_hull_fac_6
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_light_ASM_battery }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_light_ASM_battery
+			ship_torpedo
+			light_ship_engine
+		}
+	}
+
+	screen_fac_7 = {
+		priority = {
+			factor = 600
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_8
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_7
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 12000
+
+			type = mdg_ship_hull_fac_7
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_light_ASM_battery }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_light_ASM_battery
+			ship_torpedo
+			light_ship_engine
+		}
+	}
+
+	screen_fac_8 = {
+		priority = {
+			factor = 600
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_9
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_8
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 14000
+
+			type = mdg_ship_hull_fac_8
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_light_ASM_battery }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_light_ASM_battery
+			ship_torpedo
+			light_ship_engine
+		}
+	}
+
+	screen_fac_9 = {
+		priority = {
+			factor = 600
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_10
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_9
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 16000
+
+			type = mdg_ship_hull_fac_9
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_light_ASM_battery }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_ciws }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_light_ASM_battery
+			ship_torpedo
+			ship_ciws
+			light_ship_engine
+		}
+	}
+
+	screen_fac_10 = {
+		priority = {
+			factor = 600
+		}
+
+		enable = {
+			has_tech = ship_hull_light_10
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 18000
+
+			type = mdg_ship_hull_fac_10
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_light_ASM_battery }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_ciws }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_light_ASM_battery
+			ship_torpedo
+			ship_ciws
+			light_ship_engine
+		}
+	}
+}
+
+# mirrors generic_escorts_fac from mdg_fac.txt
+uttnh_generic_escort_fac = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+	}
+
+	roles = {
+		naval_escort_fac
+	}
+
+	priority = {
+		factor = 1000
+		modifier = {
+			factor = 5
+			anti_submarine_strategy_required_trigger = yes
+		}
+		modifier = {
+			factor = 0
+			NOT = {
+				has_tech = ship_hull_light_5
+			}
+		}
+		modifier = {
+			factor = 2
+			has_tech = ship_hull_light_5
+		}
+	}
+
+	escort_fac_5 = {
+		priority = {
+			factor = 4800
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_6
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_5
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 8000
+
+			type = mdg_ship_hull_fac_5
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_sonar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = empty
+				rear_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_depth_charge
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_sonar
+			ship_depth_charge
+			light_ship_engine
+		}
+	}
+
+	escort_fac_6 = {
+		priority = {
+			factor = 4800
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_7
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_6
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 10000
+
+			type = mdg_ship_hull_fac_6
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_sonar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = empty
+				rear_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_depth_charge
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_sonar
+			ship_depth_charge
+			light_ship_engine
+		}
+	}
+
+	escort_fac_7 = {
+		priority = {
+			factor = 4800
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_8
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_7
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 12000
+
+			type = mdg_ship_hull_fac_7
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_sonar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = empty
+				rear_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_depth_charge
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_sonar
+			ship_depth_charge
+			light_ship_engine
+		}
+	}
+
+	escort_fac_8 = {
+		priority = {
+			factor = 4800
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_9
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_8
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 14000
+
+			type = mdg_ship_hull_fac_8
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_sonar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = empty
+				rear_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_depth_charge
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_sonar
+			ship_depth_charge
+			light_ship_engine
+		}
+	}
+
+	escort_fac_9 = {
+		priority = {
+			factor = 4800
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_10
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_9
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 16000
+
+			type = mdg_ship_hull_fac_9
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_sonar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = empty
+				rear_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_depth_charge
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_sonar
+			ship_depth_charge
+			light_ship_engine
+		}
+	}
+
+	escort_fac_10 = {
+		priority = {
+			factor = 4800
+		}
+
+		enable = {
+			has_tech = ship_hull_light_10
+		}
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 18000
+
+			type = mdg_ship_hull_fac_10
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_sonar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = empty
+				rear_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_depth_charge }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_depth_charge
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_sonar
+			ship_depth_charge
+			light_ship_engine
+		}
+	}
+}
+
+# mirrors naval_mine_layer_fac from mdg_fac.txt
+uttnh_generic_mine_layer_fac = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+	}
+
+	roles = {
+		naval_mine_layer_fac
+	}
+
+	priority = {
+		factor = 3
+		modifier = {
+			factor = 5
+			has_war = yes
+		}
+		modifier = {
+			is_major = no
+			factor = 5
+		}
+		modifier = {
+			factor = 0
+			NOT = {
+				has_tech = ship_hull_light_5
+			}
+		}
+		modifier = {
+			factor = 2
+			has_tech = ship_hull_light_5
+		}
+	}
+
+	mine_layer_fac_5 = {
+		priority = {
+			factor = 2000
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_6
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_5
+		}
+
+		role_icon_index = 5
+
+		target_variant = {
+			match_value = 8000
+
+			type = mdg_ship_hull_fac_5
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_mine_layer
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_torpedo
+			ship_mine_layer
+			light_ship_engine
+		}
+	}
+
+	mine_layer_fac_6 = {
+		priority = {
+			factor = 2000
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_7
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_6
+		}
+
+		role_icon_index = 5
+
+		target_variant = {
+			match_value = 10000
+
+			type = mdg_ship_hull_fac_6
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_mine_layer
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_torpedo
+			ship_mine_layer
+			light_ship_engine
+		}
+	}
+
+	mine_layer_fac_7 = {
+		priority = {
+			factor = 2000
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_8
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_7
+		}
+
+		role_icon_index = 5
+
+		target_variant = {
+			match_value = 12000
+
+			type = mdg_ship_hull_fac_7
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_mine_layer
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_torpedo
+			ship_mine_layer
+			light_ship_engine
+		}
+	}
+
+	mine_layer_fac_8 = {
+		priority = {
+			factor = 2000
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_9
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_8
+		}
+
+		role_icon_index = 5
+
+		target_variant = {
+			match_value = 14000
+
+			type = mdg_ship_hull_fac_8
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_mine_layer
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_torpedo
+			ship_mine_layer
+			light_ship_engine
+		}
+	}
+
+	mine_layer_fac_9 = {
+		priority = {
+			factor = 2000
+			modifier = {
+				factor = 0.25
+				has_tech = ship_hull_light_10
+			}
+		}
+
+		enable = {
+			has_tech = ship_hull_light_9
+		}
+
+		role_icon_index = 5
+
+		target_variant = {
+			match_value = 16000
+
+			type = mdg_ship_hull_fac_9
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_mine_layer
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_torpedo
+			ship_mine_layer
+			light_ship_engine
+		}
+	}
+
+	mine_layer_fac_10 = {
+		priority = {
+			factor = 2000
+		}
+
+		enable = {
+			has_tech = ship_hull_light_10
+		}
+
+		role_icon_index = 5
+
+		target_variant = {
+			match_value = 18000
+
+			type = mdg_ship_hull_fac_10
+			modules = {
+				fixed_ship_battery_slot = {
+					any_of = { mdg_ship_light_guns }
+					upgrade > current
+				}
+				fixed_ship_radar_slot = {
+					any_of = { ship_radar }
+					upgrade > current
+				}
+				fixed_ship_torpedo_slot = {
+					any_of = { ship_torpedo }
+					upgrade > current
+				}
+				rear_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				mid_1_custom_slot = {
+					any_of = { ship_mine_layer }
+					upgrade > current
+				}
+				fixed_ship_engine_slot = {
+					any_of = { light_ship_engine }
+					upgrade = current
+				}
+			}
+		}
+
+		requirements = {
+			module = ship_mine_layer
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_radar
+			ship_torpedo
+			ship_mine_layer
+			light_ship_engine
+		}
+	}
+}
