@@ -1,0 +1,29 @@
+﻿l_german:
+ mdg_corvette_5: "Korvette V"
+ mdg_corvette_5_desc: "Korvette V Beschreibung"
+
+ mdg_fac_5: "Schnellkampfboote V"
+ mdg_fac_5_desc: "Beschreibung der Schnellkampfboote V"
+
+ mdg_frigate_5: "Fregatte V"
+ mdg_frigate_5_desc: "Fregatte V Beschreibung"
+
+ mdg_ship_hull_fac_5: "Schnellkampfboote von 1948"
+ mdg_ship_hull_fac_5_desc: "Beschreibung des Schnellkampfboote von 1948"
+
+ mdg_ship_hull_corvette_5: "Korvette von 1948"
+ mdg_ship_hull_corvette_5_desc: "Beschreibung des Korvette von 1948"
+
+ mdg_ship_hull_frigate_5: "Fregatte von 1948"
+ mdg_ship_hull_frigate_5_desc: "Beschreibung des Fregatte von 1948"
+
+ ship_hull_light_5: "Zerstörerrumpf 1948"
+ ship_hull_light_5_desc: "Um in einem sich schnell wandelnden und feindlichen maritimen Umfeld erfolgreich zu sein, verfügen moderne Zerstörer über vollautomatische Hauptgeschütze, verbesserte Maschinen, erweiterte Ortungsausrüstung und effektive U-Boot-Abwehrwaffen."
+ ship_hull_cruiser_5: "Kreuzerrumpf 1948"
+ ship_hull_cruiser_5_desc: "Moderne Innovationen in der Seekriegsführung haben dazu geführt, dass Kreuzer größer, schneller und mit mehr Munition ausgestattet sind als Kreuzer der vorherigen Generation."
+ ship_hull_heavy_5: "Schwerer Schiffsrumpf 1948"
+ ship_hull_heavy_5_desc: "Da das Zeitalter der Schlachtschiffe zu Ende geht, gelten diese riesigen Titanen oft als kultige Relikte einer zerstörerischen Epoche, die entweder als Museumsexponate bewahrt oder symbolisch aufgegeben werden."
+ ship_hull_carrier_4: "Flugzeugträger-Rumpf 1948"
+ ship_hull_carrier_4_desc: "Dank der Überlegenheit der Luftfahrt gegenüber Großkalibergeschützen tragen diese Nachkriegs-Flugzeugträger eine größere Anzahl moderner Flugzeuge, Flakgeschütze und Luftabwehrsysteme an Bord. Die Vorherrschaft am Himmel über den Meeren wird ein Leichtes sein, sobald diese riesigen Giganten in See stechen."
+ ship_hull_submarine_5: "U-Boot-Rumpf 1948"
+ ship_hull_submarine_5_desc: "Diese fortschrittlichen Diesel-Elektro-U-Boote zeichnen sich durch eine verbesserte Rumpfkonstruktion aus. Ausgestattet mit schnelleren und genaueren Torpedos, sind sie hervorragend für Geleitschutzangriffe und Abfangoperationen geeignet, was sie zu einem entscheidenden Mittel in maritimen Konflikten macht."

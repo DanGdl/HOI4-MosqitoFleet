@@ -1,0 +1,18 @@
+﻿l_english:
+ mdg_corvette_5: "Corvette V"
+ mdg_corvette_5_desc: "Corvette V description"
+
+ mdg_fac_5: "Fast attack craft V"
+ mdg_fac_5_desc: "Fast attack craft V description"
+
+ mdg_frigate_5: "Frigate V"
+ mdg_frigate_5_desc: "Frigate V description"
+
+ mdg_ship_hull_fac_5: "1948 fast attack craft"
+ mdg_ship_hull_fac_5_desc: "1948 fast attack craft description"
+
+ mdg_ship_hull_corvette_5: "1948 corvette"
+ mdg_ship_hull_corvette_5_desc: "1948 corvette description"
+
+ mdg_ship_hull_frigate_5: "1948 frigate"
+ mdg_ship_hull_frigate_5_desc: "1948 frigate description"

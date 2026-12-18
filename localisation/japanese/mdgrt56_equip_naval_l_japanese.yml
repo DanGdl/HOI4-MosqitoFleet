@@ -1,0 +1,29 @@
+﻿l_japanese:
+ mdg_corvette_5: "コルベット V"
+ mdg_corvette_5_desc: "コルベット V の説明"
+
+ mdg_fac_5: "高速攻撃艇 V"
+ mdg_fac_5_desc: "高速攻撃艇 V の説明"
+
+ mdg_frigate_5: "フリゲート V"
+ mdg_frigate_5_desc: "フリゲート V の説明"
+
+ mdg_ship_hull_fac_5: "1948年型高速攻撃艇"
+ mdg_ship_hull_fac_5_desc: "1948年型高速攻撃艇の説明"
+
+ mdg_ship_hull_corvette_5: "1948年式コルベット"
+ mdg_ship_hull_corvette_5_desc: "1948年式コルベットの説明"
+
+ mdg_ship_hull_frigate_5: "1948年式フリゲート"
+ mdg_ship_hull_frigate_5_desc: "1948年式フリゲートの説明"
+
+ ship_hull_light_5: "1948年型駆逐艦船体"
+ ship_hull_light_5_desc: "急速に変化し敵対的な海洋環境で有効に運用するため、現代的な駆逐艦の設計には完全自動化された主砲、改良された機関、強化された探知装置、そして効果的な対潜兵装が取り入れられている。"
+ ship_hull_cruiser_5: "1948年型巡洋艦船体"
+ ship_hull_cruiser_5_desc: "海戦における近代的な革新により、巡洋艦は前世代の艦と比べて、より大型化・高速化し、より多くの弾薬を搭載するようになった。"
+ ship_hull_heavy_5: "1948年型大型艦船体"
+ ship_hull_heavy_5_desc: "戦艦の時代が終わりを迎える中、これらの巨大な艦は破壊の時代を象徴する遺物として、博物館で保存されるか、あるいはその運命を示す形で退役される存在と見なされることが多い。"
+ ship_hull_carrier_4: "1948年型航空母艦船体"
+ ship_hull_carrier_4_desc: "大口径砲に対する航空戦力の優位性により、これらの戦後型航空母艦は、より多くの最新鋭航空機、対空砲、そして高度な防空装備を搭載している。これらの巨大な艦が海へ出撃すれば、海上の空を制することは容易となるだろう。"
+ ship_hull_submarine_5: "1948年型潜水艦船体"
+ ship_hull_submarine_5_desc: "これらの先進的なディーゼル・エレクトリック潜水艦は、改良された船体設計を備えている。より高速で高精度な魚雷で武装し、船団襲撃や迎撃に優れており、海上戦争の形成において極めて重要な存在である。"

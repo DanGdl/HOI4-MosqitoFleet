@@ -1,0 +1,242 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "GFX_improved_seaplane_tender_medium"
+		texturefile = "gfx/interface/technologies/improved_seaplane_tender.dds"
+	}
+
+	### NAVAL TECH ###
+	# FACS
+	# GENERIC
+	SpriteType = {
+		name = "GFX_mdg_fac_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_fac_5.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_fac_5.dds"
+	}
+
+
+	# ENG
+	SpriteType = {
+		name = "GFX_ENG_mdg_fac_5_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_fac_5.dds"
+	}
+
+	# GER
+	SpriteType = {
+		name = "GFX_GER_mdg_fac_5_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_fac_5.dds"
+	}
+
+	# ITA
+	SpriteType = {
+		name = "GFX_ITA_mdg_fac_5_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_fac_5.dds"
+	}
+
+	# JAP
+	SpriteType = {
+		name = "GFX_JAP_mdg_fac_5_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_fac_5.dds"
+	}
+
+	# SOV
+	SpriteType = {
+		name = "GFX_SOV_mdg_fac_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_fac_5.dds"
+	}
+
+	# USA (same as generic)
+	#SpriteType = {
+	#	name = "GFX_USA_mdg_fac_5_medium"
+	#	texturefile = "gfx/interface/technologies/USA_mdg_fac_5.dds"
+	#}
+	#SpriteType = {
+	#	name = "GFX_USA_mdg_ship_hull_fac_5_medium"
+	#	texturefile = "gfx/interface/technologies/USA_mdg_fac_5.dds"
+	#}
+
+
+	# CORVETTES
+	# GENERIC
+	SpriteType = {
+		name = "GFX_mdg_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_corvette_5.dds"
+	}
+
+	# ENG
+	#SpriteType = {
+	#	name = "GFX_ENG_mdg_corvette_5_medium"
+	#	texturefile = "gfx/interface/technologies/ENG_mdg_corvette_5.dds"
+	#}
+	#SpriteType = {
+	#	name = "GFX_ENG_mdg_ship_hull_corvette_5_medium"
+	#	texturefile = "gfx/interface/technologies/ENG_mdg_corvette_5.dds"
+	#}
+
+	# GER
+	SpriteType = {
+		name = "GFX_GER_mdg_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_corvette_5.dds"
+	}
+
+	# ITA
+	SpriteType = {
+		name = "GFX_ITA_mdg_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_corvette_5.dds"
+	}
+
+	# JAP
+	SpriteType = {
+		name = "GFX_JAP_mdg_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_corvette_5.dds"
+	}
+
+	# SOV
+	SpriteType = {
+		name = "GFX_SOV_mdg_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_corvette_5.dds"
+	}
+
+	# USA
+	SpriteType = {
+		name = "GFX_USA_mdg_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_corvette_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mdg_ship_hull_corvette_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_corvette_5.dds"
+	}
+
+
+	# FRIGATES
+	# GENERIC
+	SpriteType = {
+		name = "GFX_mdg_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/ENG_mdg_frigate_5.dds"
+	}
+
+	# France
+	SpriteType = {
+		name = "GFX_FRA_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_5.dds"
+	}
+
+	# ENG (same as generic)
+	#SpriteType = {
+	#	name = "GFX_ENG_mdg_frigate_5_medium"
+	#	texturefile = "gfx/interface/technologies/ENG_mdg_frigate_5.dds"
+	#}
+	#SpriteType = {
+	#	name = "GFX_ENG_mdg_ship_hull_frigate_5_medium"
+	#	texturefile = "gfx/interface/technologies/ENG_mdg_frigate_5.dds"
+	#}
+
+	# GER
+	SpriteType = {
+		name = "GFX_GER_mdg_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/GER_mdg_frigate_5.dds"
+	}
+
+	# ITA
+	SpriteType = {
+		name = "GFX_ITA_mdg_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/ITA_mdg_frigate_5.dds"
+	}
+
+	# JAP
+	SpriteType = {
+		name = "GFX_JAP_mdg_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/JAP_mdg_frigate_5.dds"
+	}
+
+	# SOV
+	SpriteType = {
+		name = "GFX_SOV_mdg_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/SOV_mdg_frigate_5.dds"
+	}
+
+	# USA
+	SpriteType = {
+		name = "GFX_USA_mdg_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_mdg_ship_hull_frigate_5_medium"
+		texturefile = "gfx/interface/technologies/USA_mdg_frigate_5.dds"
+	}
+
+	# OTHERS
+	# FACS
+	SpriteType = {
+		name = "GFX_DEN_mdg_ship_hull_fac_5_medium"
+		texturefile = "gfx/interface/technologies/DEN_mdg_fac_5.dds"
+	}
+}

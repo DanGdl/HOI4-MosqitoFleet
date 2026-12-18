@@ -800,11 +800,6 @@ script_enum_equipment_bonus_type = {
 	ship_hull_cruiser_modern_aa
 
 	mdg_fac
-	mdg_fac_1
-	mdg_fac_2
-	mdg_fac_3
-	mdg_fac_4
-	mdg_fac_5
 	mdg_ship_hull_fac
 	mdg_ship_hull_fac_1
 	mdg_ship_hull_fac_2
@@ -813,11 +808,6 @@ script_enum_equipment_bonus_type = {
 	mdg_ship_hull_fac_5
 
 	mdg_corvette
-	mdg_corvette_1
-	mdg_corvette_2
-	mdg_corvette_3
-	mdg_corvette_4
-	mdg_corvette_5
 	mdg_ship_hull_corvette
 	mdg_ship_hull_corvette_1
 	mdg_ship_hull_corvette_2
@@ -826,11 +816,6 @@ script_enum_equipment_bonus_type = {
 	mdg_ship_hull_corvette_5
 
 	mdg_frigate
-	mdg_frigate_1
-	mdg_frigate_2
-	mdg_frigate_3
-	mdg_frigate_4
-	mdg_frigate_5
 	mdg_ship_hull_frigate
 	mdg_ship_hull_frigate_1
 	mdg_ship_hull_frigate_2
@@ -839,22 +824,18 @@ script_enum_equipment_bonus_type = {
 	mdg_ship_hull_frigate_5
 
 	mdg_midget_submarine
-	mdg_midget_submarine_1
 	mdg_ship_hull_midget_submarine
 	mdg_ship_hull_midget_submarine_1
 
 	mdg_hydrofoil
-	mdg_hydrofoil_1
 	mdg_ship_hull_hydrofoil
 	mdg_ship_hull_hydrofoil_1
 
 	mdg_auxiliary
-	mdg_auxiliary_1
 	mdg_ship_hull_auxiliary
 	mdg_ship_hull_auxiliary_1
 
 	mdg_mac
-	mdg_mac_1
 	mdg_ship_hull_mac
 	mdg_ship_hull_mac_1
 }

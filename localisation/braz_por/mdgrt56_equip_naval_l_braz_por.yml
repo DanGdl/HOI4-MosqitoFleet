@@ -1,0 +1,29 @@
+﻿l_braz_por:
+ mdg_corvette_5: "Corveta V"
+ mdg_corvette_5_desc: "Descrição do corveta V"
+
+ mdg_fac_5: "Embarcação de Ataque Rápido V"
+ mdg_fac_5_desc: "Descrição da Embarcação de Ataque Rápido V"
+
+ mdg_frigate_5: "Fragata V"
+ mdg_frigate_5_desc: "Descrição do fragata V"
+
+ mdg_ship_hull_fac_5: "Embarcação de Ataque Rápido de 1948"
+ mdg_ship_hull_fac_5_desc: "Descrição da Embarcação de Ataque Rápido de 1948"
+
+ mdg_ship_hull_corvette_5: "Corveta de 1948"
+ mdg_ship_hull_corvette_5_desc: "Descrição de corveta de 1948"
+
+ mdg_ship_hull_frigate_5: "Fragata de 1948"
+ mdg_ship_hull_frigate_5_desc: "Descrição de fragata de 1948"
+
+ ship_hull_light_5: "Casco de Contratorpedeiro de 1948"
+ ship_hull_light_5_desc: "Para operar com sucesso em um ambiente marítimo em rápida mudança e hostil, os projetos modernos de contratorpedeiros incorporam canhões principais totalmente automáticos, maquinário aprimorado, equipamentos de detecção avançados e armamentos antissubmarino eficazes."
+ ship_hull_cruiser_5: "Casco de Cruzador de 1948"
+ ship_hull_cruiser_5_desc: "As inovações modernas na guerra naval levaram ao desenvolvimento de cruzadores maiores, mais rápidos e capazes de transportar mais munição do que os cruzadores da geração anterior."
+ ship_hull_heavy_5: "Casco de Navio Pesado de 1948"
+ ship_hull_heavy_5_desc: "Com a era dos encouraçados chegando ao fim, esses enormes titãs são frequentemente vistos como relíquias icônicas de uma época destrutiva, dignas de preservação como peças de museu ou de uma aposentadoria deliberada de seu papel em combate."
+ ship_hull_carrier_4: "Casco de Porta-Aviões de 1948"
+ ship_hull_carrier_4_desc: "Com a supremacia da aviação sobre a artilharia de grande calibre, esses porta-aviões do pós-guerra transportam um número maior de aeronaves modernas, canhões antiaéreos e sistemas de defesa aérea. Dominar os céus sobre os mares será tarefa fácil quando esses enormes gigantes entrarem em operação."
+ ship_hull_submarine_5: "Casco de Submarino de 1948"
+ ship_hull_submarine_5_desc: "Esses avançados submarinos diesel-elétricos apresentam um projeto de casco aprimorado. Armados com torpedos mais rápidos e precisos, destacam-se em ataques a comboios e operações de interdição, tornando-se ativos essenciais na condução dos conflitos navais."
