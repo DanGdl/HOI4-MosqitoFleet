@@ -109,7 +109,6 @@ equipment_modules = {
 		}
 
 		build_cost_resources = {
-			steel = 1
 		}
 
 		multiply_stats = {
