@@ -50,7 +50,7 @@ mdg_corvettes = {
 				}
 				fixed_ship_anti_air_slot = ship_anti_air
 				fixed_ship_fire_control_system_slot = {
-					any_of = { ship_radar ship_fire_control_system }
+					any_of = { ship_sonar ship_fire_control_system }
 					upgrade > current
 				}
 				fixed_ship_radar_slot = {
@@ -112,7 +112,7 @@ mdg_corvettes = {
 					upgrade > current
 				}
 				fixed_ship_fire_control_system_slot = {
-					any_of = { ship_radar ship_fire_control_system }
+					any_of = { ship_sonar ship_fire_control_system }
 					upgrade > current
 				}
 				fixed_ship_radar_slot = {
@@ -174,7 +174,7 @@ mdg_corvettes = {
 					upgrade > current
 				}
 				fixed_ship_fire_control_system_slot = {
-					any_of = { ship_radar ship_fire_control_system }
+					any_of = { ship_sonar ship_fire_control_system }
 					upgrade > current
 				}
 				fixed_ship_radar_slot = {
@@ -236,7 +236,7 @@ mdg_corvettes = {
 					upgrade > current
 				}
 				fixed_ship_fire_control_system_slot = {
-					any_of = { ship_radar ship_fire_control_system }
+					any_of = { ship_sonar ship_fire_control_system }
 					upgrade > current
 				}
 				fixed_ship_radar_slot = {
@@ -334,11 +334,11 @@ generic_escorts_corvette = {
 					upgrade > current
 				}
 				fixed_ship_fire_control_system_slot = {
-					any_of = { ship_radar }
+					any_of = { ship_sonar }
 					upgrade > current
 				}
 				fixed_ship_radar_slot = {
-					any_of = { ship_sonar }
+					any_of = { ship_radar }
 					upgrade > current
 				}
 				fixed_ship_engine_slot = {
@@ -400,11 +400,11 @@ generic_escorts_corvette = {
 					upgrade > current
 				}
 				fixed_ship_fire_control_system_slot = {
-					any_of = { ship_radar }
+					any_of = { ship_sonar }
 					upgrade > current
 				}
 				fixed_ship_radar_slot = {
-					any_of = { ship_sonar }
+					any_of = { ship_radar }
 					upgrade > current
 				}
 				fixed_ship_engine_slot = {
@@ -467,11 +467,11 @@ generic_escorts_corvette = {
 					upgrade > current
 				}
 				fixed_ship_fire_control_system_slot = {
-					any_of = { ship_radar }
+					any_of = { ship_sonar }
 					upgrade > current
 				}
 				fixed_ship_radar_slot = {
-					any_of = { ship_sonar }
+					any_of = { ship_radar }
 					upgrade > current
 				}
 				fixed_ship_engine_slot = {
@@ -534,11 +534,11 @@ generic_escorts_corvette = {
 					upgrade > current
 				}
 				fixed_ship_fire_control_system_slot = {
-					any_of = { ship_radar }
+					any_of = { ship_sonar }
 					upgrade > current
 				}
 				fixed_ship_radar_slot = {
-					any_of = { ship_sonar }
+					any_of = { ship_radar }
 					upgrade > current
 				}
 				fixed_ship_engine_slot = {
@@ -767,7 +767,7 @@ naval_mine_layer_corvette = {
 				}
 				fixed_ship_torpedo_slot = empty
 				fixed_ship_fire_control_system_slot = {
-					any_of = { ship_fire_control_system ship_radar }
+					any_of = { ship_fire_control_system ship_sonar }
 					upgrade > current
 				}
 				fixed_ship_radar_slot = {
