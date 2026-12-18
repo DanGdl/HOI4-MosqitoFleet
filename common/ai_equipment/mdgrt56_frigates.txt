@@ -1,0 +1,870 @@
+# AI designs for the 1948 (tier 5) frigates. Tiers 1-4 are in MosquitoFleet.
+# Tier 5 exists only with RT56, so it has its own design groups that share roles with the MosquitoFleet ones.
+# Group priorities are the same as in MosquitoFleet, design priorities are 10 times higher than for tier 4.
+
+ENG_mdgrt56_frigates = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+		ENG
+	}
+
+	roles = {
+		naval_screen_frigate
+	}
+
+	priority = {
+		factor = 500
+		modifier = {
+			factor = 2
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_frigate_modern = {
+
+		priority = {
+			factor = 4000
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = ship_torpedo
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_depth_charge
+				mid_2_custom_slot = ship_anti_air
+				rear_1_custom_slot = ship_anti_air
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			ship_torpedo
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+		}
+	}
+}
+
+ENG_mdgrt56_escorts_frigate = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+		ENG
+	}
+
+	roles = {
+		naval_escort_frigate
+	}
+
+	priority = {
+		factor = 100
+		modifier = {
+			factor = 2
+			anti_submarine_strategy_required_trigger = yes
+		}
+		modifier = {
+			factor = 50
+			convoy_threat > 0.5
+		}
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_escort_frigate_modern = {
+
+		priority = {
+			factor = 4000
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 3
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = empty
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_depth_charge
+				mid_2_custom_slot = ship_depth_charge
+				rear_1_custom_slot = ship_anti_air
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+		}
+	}
+}
+
+FRA_mdgrt56_frigates = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+		FRA
+	}
+
+	roles = {
+		naval_screen_frigate
+	}
+
+	priority = {
+		factor = 50
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_frigate_modern = {
+
+		priority = {
+			factor = 500
+			modifier = {
+				factor = 2
+				OR = {
+					has_war_with = USA
+					has_war_with = JAP
+					has_war_with = ENG
+				}
+			}
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = ship_torpedo
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_depth_charge
+				mid_2_custom_slot = ship_depth_charge
+				rear_1_custom_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			ship_torpedo
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+		}
+	}
+}
+
+GER_mdgrt56_frigates = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+		GER
+	}
+
+	roles = {
+		naval_screen_frigate
+	}
+
+	priority = {
+		factor = 50
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_frigate_modern = {
+
+		priority = {
+			factor = 10
+			modifier = {
+				factor = 20
+				GER_naval_interest_trigger = yes
+			}
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = ship_torpedo
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_torpedo
+				mid_2_custom_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			ship_torpedo
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+		}
+	}
+}
+
+ITA_mdgrt56_frigates = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+		ITA
+	}
+
+	roles = {
+		naval_screen_frigate
+	}
+
+	priority = {
+		factor = 50
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_frigate_modern = {
+
+		priority = {
+			factor = 1000
+			modifier = {
+				factor = 2
+				OR = {
+					has_war_with = USA
+					has_war_with = JAP
+					has_war_with = ENG
+				}
+			}
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = ship_torpedo
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_depth_charge
+				mid_2_custom_slot = ship_depth_charge
+				rear_1_custom_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			ship_torpedo
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+		}
+	}
+}
+
+ITA_mdgrt56_escorts_frigate = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+		ITA
+	}
+
+	roles = {
+		naval_escort_frigate
+	}
+
+	priority = {
+		factor = 200
+		modifier = {
+			factor = 5
+			anti_submarine_strategy_required_trigger = yes
+		}
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_escort_frigate_modern = {
+
+		priority = {
+			factor = 1000
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 3
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = empty
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_depth_charge
+				mid_2_custom_slot = ship_depth_charge
+				rear_1_custom_slot = ship_anti_air
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+		}
+	}
+}
+
+JAP_mdgrt56_frigates = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+		JAP
+	}
+
+	roles = {
+		naval_screen_frigate
+	}
+
+	priority = {
+		factor = 100
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_frigate_modern = {
+
+		priority = {
+			factor = 4000
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = ship_torpedo
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_depth_charge
+				mid_2_custom_slot = ship_anti_air
+				rear_1_custom_slot = ship_anti_air
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			ship_torpedo
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+		}
+	}
+}
+
+JAP_mdgrt56_escorts_frigate = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+		JAP
+	}
+
+	roles = {
+		naval_escort_frigate
+	}
+
+	priority = {
+		factor = 200
+		modifier = {
+			factor = 10
+			anti_submarine_strategy_required_trigger = yes
+		}
+		modifier = {
+			factor = 20
+			convoy_threat > 0.5
+		}
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_escort_frigate_modern = {
+
+		priority = {
+			factor = 4000
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				convoy_threat > 0.5
+			}
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 3
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = empty
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_depth_charge
+				mid_2_custom_slot = ship_depth_charge
+				rear_1_custom_slot = ship_anti_air
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+		}
+	}
+}
+
+USA_mdgrt56_frigates = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+		USA
+	}
+
+	roles = {
+		naval_screen_frigate
+	}
+
+	priority = {
+		factor = 500
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_frigate_modern = {
+
+		priority = {
+			factor = 4000
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = ship_torpedo
+				front_1_custom_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				mid_1_custom_slot = ship_depth_charge
+				mid_2_custom_slot = ship_anti_air
+				rear_1_custom_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			ship_torpedo
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+		}
+	}
+}
+
+USA_mdgrt56_escorts_frigate = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+		USA
+	}
+
+	roles = {
+		naval_escort_frigate
+	}
+
+	priority = {
+		factor = 1000
+		modifier = {
+			factor = 5
+			anti_submarine_strategy_required_trigger = yes
+		}
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_escort_frigate_modern = {
+
+		priority = {
+			factor = 4000
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				convoy_threat > 0.5
+			}
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 3
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = empty
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_depth_charge
+				mid_2_custom_slot = ship_depth_charge
+				rear_1_custom_slot = ship_anti_air
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+		}
+	}
+}
+
+mdgrt56_frigates = {
+	category = naval
+
+	blocked_for = {
+		ENG
+		FRA
+		GER
+		ITA
+		JAP
+		USA
+	}
+
+	available_for = {
+	}
+
+	roles = {
+		naval_screen_frigate
+	}
+
+	priority = {
+		factor = 2600
+		modifier = {
+			factor = 2
+			is_major = no
+		}
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_frigate_modern = {
+
+		priority = {
+			factor = 3000
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = { any_of = { ship_radar ship_sonar } }
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = ship_torpedo
+				front_1_custom_slot = { any_of = { ship_depth_charge mdg_ship_light_cannon mdg_ship_light_cannon_dp ship_anti_air } }
+				mid_1_custom_slot = { any_of = { ship_depth_charge mdg_ship_light_cannon mdg_ship_light_cannon_dp ship_torpedo ship_anti_air } }
+				mid_2_custom_slot = { any_of = { ship_depth_charge mdg_ship_light_cannon mdg_ship_light_cannon_dp ship_torpedo ship_anti_air } }
+				rear_1_custom_slot = { any_of = { ship_depth_charge mdg_ship_light_cannon mdg_ship_light_cannon_dp ship_seaplane_tender ship_torpedo ship_anti_air } }
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			ship_torpedo
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+			ship_seaplane_tender
+		}
+	}
+}
+
+mdgrt56_generic_escorts_frigate = {
+	category = naval
+
+	blocked_for = {
+		ENG
+		FRA
+		GER
+		ITA
+		JAP
+		USA
+	}
+
+	available_for = {
+	}
+
+	roles = {
+		naval_escort_frigate
+	}
+
+	priority = {
+		factor = 1000
+		modifier = {
+			factor = 5
+			anti_submarine_strategy_required_trigger = yes
+		}
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_escort_frigate_modern = {
+
+		priority = {
+			factor = 1200
+			modifier = {
+				factor = 20
+				anti_submarine_strategy_required_trigger = yes
+			}
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_frigate_5
+			modules = {
+				fixed_ship_battery_slot = { any_of = { mdg_ship_light_cannon_dp mdg_ship_light_cannon } }
+				fixed_ship_anti_air_slot = ship_anti_air
+				fixed_ship_fire_control_system_slot = ship_fire_control_system
+				fixed_ship_radar_slot = ship_sonar
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_torpedo_slot = empty
+				front_1_custom_slot = ship_anti_air
+				mid_1_custom_slot = ship_depth_charge
+				mid_2_custom_slot = ship_depth_charge
+				rear_1_custom_slot = { any_of = { ship_depth_charge ship_seaplane_tender } }
+			}
+		}
+
+		allowed_modules = {
+			ship_anti_air
+			ship_depth_charge
+			mdg_ship_light_cannon_dp
+			mdg_ship_light_cannon
+			light_ship_engine
+			ship_sonar
+			ship_fire_control_system
+			ship_radar
+			ship_seaplane_tender
+		}
+	}
+}

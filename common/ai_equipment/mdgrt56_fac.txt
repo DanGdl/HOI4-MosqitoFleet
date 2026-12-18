@@ -1,0 +1,126 @@
+# AI designs for the 1948 (tier 5) fast attack craft. Tiers 1-4 are in MosquitoFleet.
+# Tier 5 exists only with RT56, so it has its own design groups that share roles with the MosquitoFleet ones.
+# Group priorities are the same as in MosquitoFleet, design priorities are 10 times higher than for tier 4.
+
+mdgrt56_facs = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+	}
+
+	roles = {
+		naval_screen_fac
+	}
+
+	priority = {
+		factor = 2650
+		modifier = {
+			factor = 2
+			is_major = no
+		}
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_fac_modern = {
+
+		priority = {
+			factor = 3000
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_fac_5
+			modules = {
+				fixed_ship_battery_slot = mdg_ship_light_guns
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_radar_slot = { any_of = { ship_radar ship_sonar } }
+				fixed_ship_torpedo_slot = ship_torpedo
+				mid_1_custom_slot = { any_of = { mdg_ship_light_guns ship_depth_charge } }
+				rear_1_custom_slot = { any_of = { ship_torpedo mdg_ship_light_guns ship_depth_charge } }
+			}
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_torpedo
+			ship_depth_charge
+			light_ship_engine
+			ship_radar
+			ship_sonar
+		}
+	}
+}
+
+mdgrt56_generic_escorts_fac = {
+	category = naval
+
+	blocked_for = {
+	}
+
+	available_for = {
+	}
+
+	roles = {
+		naval_escort_fac
+	}
+
+	priority = {
+		factor = 1000
+		modifier = {
+			factor = 5
+			anti_submarine_strategy_required_trigger = yes
+		}
+		modifier = {
+			factor = 0
+			not = { has_tech = modern_ship_hull_light }
+		}
+	}
+
+	mdgrt56_escort_fac_modern = {
+
+		priority = {
+			factor = 1200
+			modifier = {
+				factor = 20
+				anti_submarine_strategy_required_trigger = yes
+			}
+		}
+
+		enable = { has_tech = modern_ship_hull_light }
+
+		role_icon_index = 2
+
+		target_variant = {
+			match_value = 5500.0
+
+			type = mdg_ship_hull_fac_5
+			modules = {
+				fixed_ship_battery_slot = mdg_ship_light_guns
+				fixed_ship_engine_slot = light_ship_engine
+				fixed_ship_radar_slot = ship_radar
+				fixed_ship_torpedo_slot = empty
+				mid_1_custom_slot = ship_depth_charge
+				rear_1_custom_slot = ship_depth_charge
+			}
+		}
+
+		allowed_modules = {
+			mdg_ship_light_guns
+			ship_depth_charge
+			light_ship_engine
+			ship_radar
+			ship_sonar
+		}
+	}
+}
