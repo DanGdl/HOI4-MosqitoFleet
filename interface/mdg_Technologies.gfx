@@ -104,7 +104,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/mdg_hydrofoil_1.dds"
 	}
 
-	# TORPEDO BOATS
+	# FACS
 	# GENERIC
 	SpriteType = {
 		name = "GFX_mdg_fac_1_medium"

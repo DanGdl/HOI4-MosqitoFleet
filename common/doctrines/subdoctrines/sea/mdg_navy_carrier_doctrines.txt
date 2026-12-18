@@ -356,7 +356,7 @@ light_task_forces = {
 		}
 		surface_fleets = {
 			carrier = {
-				surface_visibility = -0.05
+				surface_visibility = -0.10
 			}
 			destroyer = {
 				surface_visibility = -0.05

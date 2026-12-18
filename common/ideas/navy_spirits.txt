@@ -77,8 +77,10 @@ ideas = {
 			available = {
 				AND = {
 					has_naval_academy = yes
-					has_doctrine = new_convoy_raiding
-					has_doctrine = small_fleet
+					OR = {
+						has_doctrine = new_convoy_raiding
+						has_doctrine = small_fleet
+					}
 				}
 			}
 
@@ -95,8 +97,10 @@ ideas = {
 				}
 				modifier = {
 					factor = 2
-					has_doctrine = new_convoy_raiding
-					has_doctrine = small_fleet
+					OR = {
+						has_doctrine = new_convoy_raiding
+						has_doctrine = small_fleet
+					}
 				}
 			}
 		}
@@ -281,8 +285,10 @@ ideas = {
 		integrated_designers_spirit = {
 			ledger = navy
 			available = {
-				has_doctrine = new_convoy_raiding
-				has_doctrine = small_fleet
+				OR = {
+					has_doctrine = new_convoy_raiding
+					has_doctrine = small_fleet
+				}
 			}
 			visible = { has_dlc = "Man the Guns" }
 			research_bonus = {
@@ -374,8 +380,10 @@ ideas = {
 		trade_interdiction_navy_spirit = {
 			ledger = navy
 			available = {
-				has_doctrine = new_convoy_raiding
-				has_doctrine = small_fleet
+				OR = {
+					has_doctrine = new_convoy_raiding
+					has_doctrine = small_fleet
+				}
 			}
 			research_bonus = {
 				ss_tech = 0.20
@@ -471,8 +479,10 @@ ideas = {
 		close_combat_navy_spirit = {
 			ledger = navy
 			available = {
-				has_doctrine = new_convoy_raiding
-				has_doctrine = small_fleet
+				OR = {
+					has_doctrine = new_convoy_raiding
+					has_doctrine = small_fleet
+				}
 			}
 			modifier ={
 				navy_screen_attack_factor = 0.05
@@ -634,8 +644,10 @@ ideas = {
 		inclimate_weather_experience_spirit = {
 			ledger = navy
 			available = {
-				has_doctrine = new_convoy_raiding
-				has_doctrine = small_fleet
+				OR = {
+					has_doctrine = new_convoy_raiding
+					has_doctrine = small_fleet
+				}
 			}
 			modifier = {
 				navy_weather_penalty = -0.4

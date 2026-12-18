@@ -1334,6 +1334,16 @@ technologies = {
 				has_war = yes
 				factor = 2
 			}
+			modifier = {
+				factor = 0
+				original_tag = GER
+				NOT = { has_completed_focus = GER_plan_z }
+			}
+			modifier = {
+				factor = 0
+				original_tag = SOV
+				NOT = { has_completed_focus = SOV_expand_the_red_fleet }
+			}
 		}
 
 		categories = {
@@ -1518,6 +1528,18 @@ technologies = {
 					tag = ITA
 				}
 				factor = 5
+			}
+
+			modifier = {
+				factor = 0
+				original_tag = GER
+				NOT = { has_completed_focus = GER_plan_z }
+			}
+
+			modifier = {
+				factor = 0
+				original_tag = SOV
+				NOT = { has_completed_focus = SOV_expand_the_red_fleet }
 			}
 
 			modifier = {
@@ -2286,12 +2308,12 @@ technologies = {
 
 			modifier = {
 				factor = 15
-				tag = USA				
+				tag = USA
 				date > 1942.1.1
 			}
 			modifier = {
 				factor = 15
-				tag = ENG				
+				tag = ENG
 				date > 1941.6.1
 			}
 			modifier = {
